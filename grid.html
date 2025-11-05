@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Bootstrap Grid</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        .one{
+            background-color: #0a53be;
+            height: 40vh;
+        }
+        .two{
+            background-color: black;
+            height: 40vh;
+        }
+        .three{
+            background-color: #0a3622;
+            height: 40vh;
+        }
+        .four{
+            background-color: #6f42c1;
+            height: 40vh;
+        }
+        body{
+            background-color: #0dcaf0;
+        }
+        .row{
+            object-fit: cover;
+        }
+       .card img{
+           border-top-left-radius: 10px;
+           border-top-right-radius: 10px;
+           /*position: relative;*/
+           height: 200px;
+           object-fit: cover;
+           /*margin-top: 20px;*/
+           /*padding: 10px;*/
+       }
+       .card{
+           border: none;
+           border-radius: 10px;
+           box-shadow: 0 4px 8px rgba( 0, 0, 0, 0.1);
+           transition: transform 0.3s ease, box-shadow 0.3s ease;
+       }
+       .card:hover{
+             transform: scale(1.05);
+             box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+       .card-title{
+           font-weight: bold;
+           color: #0a53be;
+       }
+       .btn-primary{
+           background-color: blue;
+           color: white;
+           border-radius: 25px;
+           font-weight: 500;
+           transition: 0.3s;
+       }
+       .top-section {
+  height: 300px; /* height of the banner */
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("assets/images/school-banner.jpg") center/cover no-repeat;
+  border-bottom: 5px solid #0d6efd;
+}
+
+.top-section h1 {
+  font-size: 2.5rem;
+  letter-spacing: 1px;
+}
+
+.top-section p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+    </style>
+</head>
+<body>
+<!--<div class="container">-->
+<!--    <div class="row">-->
+<!--        <div class="one col-md-2 col-sm-2 col-2"></div>-->
+<!--        <div class="two col-md-2 col-sm-2 col-2"></div>-->
+<!--        <div class="three col-md-4 col-sm-4 col-4"></div>-->
+<!--        <div class="four col-md-4 col-sm-4 col-4" ></div>-->
+<!--    </div>-->
+     <section class="top-section text-center text-white d-flex align-items-center justify-content-center">
+    <div>
+      <h1 class="display-5 fw-bold">Welcome to Our School Activities</h1>
+      <p class="lead">Learning goes beyond the classroom — explore our fun extracurriculars!</p>
+      <a href="#activities" class="btn btn-outline-light mt-3">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Activities Section -->
+  <div id="activities" class="container py-5">
+    <h2 class="text-center mb-4">Our Activities</h2>
+    <div class="row g-4">
+      <!-- Your cards here (Swimming, Biking, Beach, Coding) -->
+    </div>
+  </div>
+    <div class="row">
+        <div class="card-one col-md-3 col-sm-3 col-3">
+            <div class="card" style="width: 18rem;">
+  <img src="assets/images/children-1246383_1280.jpg" class="card-img-top" alt="children swimming">
+  <div class="card-body">
+    <h5 class="card-title">Swimming</h5>
+    <p class="card-text">We offer swimming classes and also swimming is part of the curriculum. So come and join us.</p>
+    <a href="#" class="btn btn-primary">Contact Us</a>
+  </div>
+</div>
+        </div>
+        <div class="card-two col-md-3 col-sm-3 col-3">
+            <div class="card" style="width: 18rem;">
+  <img src="assets/images/bike-775799_1280.jpg" class="card-img-top" alt="bike children">
+  <div class="card-body">
+    <h5 class="card-title">Biking</h5>
+    <p class="card-text">Some  of the children love bicycles rides. We take it as an opportunity to have fun while also exercising.</p>
+    <a href="#" class="btn btn-primary">Contact Us</a>
+  </div>
+</div>
+        </div>
+        <div class="card-three col-md-3 col-sm-3 col-3">
+            <div class="card" style="width: 18rem;">
+  <img src="assets/images/kid-1561600_1280.jpg" class="card-img-top" alt="sand playing">
+  <div class="card-body">
+    <h5 class="card-title">Beach</h5>
+    <p class="card-text">Some days we take a break from all the learning and go and unwind at the beach.</p>
+    <a href="#" class="btn btn-primary">Contact Us</a>
+  </div>
+</div>
+        </div>
+        <div class="card-four col-md-3 col-sm-3 col-3">
+            <div class="card" style="width: 18rem;">
+  <img src="assets/images/children-593313_1280.jpg" class="card-img-top" alt="coding">
+  <div class="card-body">
+    <h5 class="card-title">Coding</h5>
+    <p class="card-text">We also engage our students in various competitions such as coding contests like Topcoder.</p>
+    <a href="#" class="btn btn-primary">Contact Us</a>
+  </div>
+</div>
+        </div>
+    </div>
+</div>
+
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"> </script>
+</body>
+</html>
